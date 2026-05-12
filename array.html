@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+<body>
+    <script>
+const product = [{
+    img: "Sosis",
+    name: "Sosis",
+    desc: "Sosis Indomaret",
+    price: 15000
+},
+
+{
+    img: "Chrondog",
+    name: "Chrondog",
+    desc: "Chrondog Mozarella",
+    price: 15000
+},
+{
+    img: "Sirverqueen",
+    name: "Sirverqueen",
+    desc: "Sirverqueen Matcha",
+    price: 25000
+}];
+
+tampil = product.map((produk) => {
+    return `
+    <div class ="card">
+        <img src="${produk.img}"/>
+        <div class="card-title">%{produk.name}</div>
+        <div class="card-body">${produk.desc}</div>
+    <h3>${produk.price}</h3>
+    <button id="beli">beli</button>
+    `;
+});
+    document.write(tampil);
+    </script>
+</body>
+</html>
